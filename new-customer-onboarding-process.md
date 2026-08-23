@@ -168,7 +168,7 @@ This lab will walk you through creating a new process and configuring the variab
         - Required: checked
         - Select the Options tab and Configure the following information:
             1.	Select the Rest Service button.
-            2.	Rest URL: ```http://cic-webapps.alfdemo.com/rest-states/```
+            2.	Rest URL: ```https://edstrain.com/api/states/```
             3.	Path to array in JSON response: ```states```
             4.	ID property: ```abbreviation```
             5.	Label property: ```name```
