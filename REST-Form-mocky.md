@@ -1,6 +1,5 @@
 ## Rest form info
-
-[http://cic-webapps.alfdemo.com/rest-states/](http://cic-webapps.alfdemo.com/rest-states/)
+https://edstrain.com/api/states
 
 or
 
