@@ -520,7 +520,7 @@ The process is now generating and saving a PDF document to the Content Repositor
 | ins:StreetAddress[user #]       | string     | cAddress         |
 | ins:City[user #]        | string | cCity         |
 | ins:State[user #]           | string	        | cState         |
-| ins:Zip[user #]          | string        | cZip         |
+| ins:ZipCode[user #]          | string        | cZip         |
 | ins:Type[user #]        | string      | incidentType         |
 | ins:Severity[user #]        | string      | damageSeverity         |
 | ins:Status[user #]        | string      | cStatus         |
