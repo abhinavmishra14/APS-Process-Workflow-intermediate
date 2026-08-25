@@ -66,7 +66,6 @@ This lab will walk you through creating a new process and configuring the variab
 | cAddress     | String            |
 | cState     | String            |
 | cCity          | String            |
-| cState     | String            |
 | cZip     | String            |
 | recordCount     | Integer            |
 | recordList     | String            |
