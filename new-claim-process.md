@@ -515,16 +515,16 @@ The process is now generating and saving a PDF document to the Content Repositor
 
 | File Property | Property Type  | Variable |
 | ----------     | ---------    | -------------- |
-| cus:Firstname[user #]             | string           | cFirstName         |
-| cus:LastName[user #]      | string    | cLastName         |
-| cus:Address[user #]       | string     | cAddress         |
-| cus:City[user #]        | string | cCity         |
-| cus:State[user #]           | string	        | cState         |
-| cus:Zip[user #]          | string        | cZip         |
-| cus:Type[user #]        | string      | incidentType         |
-| cus:Severity[user #]        | string      | damageSeverity         |
-| cus:Status[user #]        | string      | cStatus         |
-| cus:Date[user #]        | string      | incidentDate         |
+| ins:FirstName[user #]             | string           | cFirstName         |
+| ins:LastName[user #]      | string    | cLastName         |
+| ins:StreetAddress[user #]       | string     | cAddress         |
+| ins:City[user #]        | string | cCity         |
+| ins:State[user #]           | string	        | cState         |
+| ins:Zip[user #]          | string        | cZip         |
+| ins:Type[user #]        | string      | incidentType         |
+| ins:Severity[user #]        | string      | damageSeverity         |
+| ins:Status[user #]        | string      | cStatus         |
+| ins:Date[user #]        | string      | incidentDate         |
 
 7. Save the configuration.
 8. Add an **End Event** to the process connected to the _Save Aspect Values_ Task.
