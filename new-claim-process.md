@@ -535,3 +535,5 @@ The process is now generating and saving a PDF document to the Content Repositor
 
 --- 
 
+## Finished Process Example
+![New Claim Process](Screenshots/APS_New_Claim.png)
