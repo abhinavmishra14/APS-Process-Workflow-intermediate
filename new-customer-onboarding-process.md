@@ -626,3 +626,5 @@ For classes, please regard the instructor for a brief presentation on Data Sourc
 
 ---
 
+## Finished Process Example
+![New Claim Process](Screenshots/APS_New_Claim.png)
